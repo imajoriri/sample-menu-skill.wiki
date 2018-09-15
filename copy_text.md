@@ -21,7 +21,7 @@ https://developers.line.me/console/register/provider/
 |スキル名|サンプルメニュー|
 |呼び出し名（メイン）|サンプルメニュー|
 |呼び出し名（サブ）|3フルメニュー|
-|AudioPlayerの使用|いいね|
+|AudioPlayerの使用|いいえ|
 |提供者について|個人 ＞ 欄を埋める。LINE IDは現時点では不要。|
 
 # P.（スロットの作成）
