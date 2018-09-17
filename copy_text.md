@@ -59,7 +59,7 @@ timezone
 * `夜ご飯`を教えて
 * `朝`
 
-# P.38（Lambda関数作成）
+# P.39（Lambda関数作成）
 
 * https://aws.amazon.com/jp/console/
 * lambda
