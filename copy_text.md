@@ -135,3 +135,6 @@ https://developers.line.me/console/
 |---|--|
 |channelAccessToken|メモしたアクセストークン|
 
+# P.66
+
+https://clova-developers.line.me/guide/#/Design/Design_Guideline_For_Extension.md#Precautions
